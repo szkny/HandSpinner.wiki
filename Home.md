@@ -16,4 +16,4 @@ $ ./bin/HandSpinner
 ```
 
 
-![image1](https://github.com/szkny/HandSpinner/wiki/images/fidget.gif)
+![image0](https://github.com/szkny/HandSpinner/wiki/images/fidget.gif)
